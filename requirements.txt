@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+transformer-lens==4.5.0
+sae-lens==6.57.1
+transformers==5.23.0
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+matplotlib==3.11.2
+psutil==7.2.2
+typst==0.15.2

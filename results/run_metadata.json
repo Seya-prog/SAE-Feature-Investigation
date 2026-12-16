@@ -1,0 +1,36 @@
+{
+  "generated_utc": "2026-12-16T08:17:14.705842+00:00",
+  "device": "cpu",
+  "cpu_model": "x86_64",
+  "logical_cpus": 8,
+  "torch_num_threads": 4,
+  "torch_num_interop_threads": 4,
+  "batch_size": 4,
+  "current_rss_mb": 1934.99,
+  "peak_rss_mb": 2626.83,
+  "model_and_sae_load_seconds": 3.722,
+  "feature_runtimes_seconds": {
+    "past_vs_present": 10.07,
+    "negation_polarity": 13.068
+  },
+  "total_runtime_seconds": 26.862,
+  "noop_tolerance": 1e-05,
+  "noop_max_abs_logit_diff": {
+    "past_vs_present": 0.0,
+    "negation_polarity": 0.0
+  },
+  "total_result_rows": 748,
+  "prompts_sha256": "48d1dc9eee71169a6c38dfe30377d16a7dc1538768dbdd71f23d5a1ec583e4fe",
+  "versions": {
+    "python": "3.11.18",
+    "platform": "Linux-7.3.8-arch1-1-x86_64-with-glibc2.44",
+    "torch": "2.15.0+cpu",
+    "transformer_lens": "4.5.0",
+    "sae_lens": "6.57.1",
+    "transformers": "5.23.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2"
+  }
+}

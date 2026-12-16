@@ -1,0 +1,1145 @@
+{
+  "generated_utc": "2026-12-16T08:10:03.849720+00:00",
+  "note": "Strictly development-split screening log; zero held-out test prompts were evaluated here.",
+  "model_id": "gpt2",
+  "sae_release": "gpt2-small-res-jb",
+  "sae_id": "blocks.8.hook_resid_pre",
+  "features": {
+    "past_vs_present": {
+      "chosen_latent_id": 1786,
+      "decoder_norm": 1.000041,
+      "mean_dev_resid_norm": 119.5615,
+      "random_control_cosines_with_decoder": {
+        "0": 0.0806,
+        "1": -0.01599,
+        "2": -0.01188
+      },
+      "top_dev_candidates": [
+        {
+          "latent_id": 1786,
+          "selected": true,
+          "paired_t_stat": 3.88,
+          "mean_gap": 2.4414,
+          "pos_mean_act": 4.0641,
+          "neg_mean_act": 1.6227,
+          "pos_active_count": 10,
+          "neg_active_count": 9,
+          "pair_win_count": 9,
+          "top_unembed_pos": [
+            [
+              " began",
+              0.989
+            ],
+            [
+              " finally",
+              0.921
+            ],
+            [
+              " abruptly",
+              0.915
+            ],
+            [
+              " wrote",
+              0.896
+            ],
+            [
+              " embarked",
+              0.892
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              " unlike",
+              -0.695
+            ],
+            [
+              "=-=-=-=-",
+              -0.686
+            ],
+            [
+              " beforehand",
+              -0.668
+            ],
+            [
+              " tho",
+              -0.619
+            ],
+            [
+              " lately",
+              -0.619
+            ]
+          ]
+        },
+        {
+          "latent_id": 11898,
+          "selected": false,
+          "paired_t_stat": 1.663,
+          "mean_gap": 0.6563,
+          "pos_mean_act": 1.2533,
+          "neg_mean_act": 0.597,
+          "pos_active_count": 6,
+          "neg_active_count": 7,
+          "pair_win_count": 5,
+          "top_unembed_pos": [
+            [
+              " countdown",
+              0.789
+            ],
+            [
+              " fireworks",
+              0.764
+            ],
+            [
+              "reetings",
+              0.764
+            ],
+            [
+              "Reviewer",
+              0.738
+            ],
+            [
+              " festivities",
+              0.726
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              " vou",
+              -0.742
+            ],
+            [
+              " moreover",
+              -0.611
+            ],
+            [
+              " furthermore",
+              -0.606
+            ],
+            [
+              " coerc",
+              -0.6
+            ],
+            [
+              " behav",
+              -0.567
+            ]
+          ]
+        },
+        {
+          "latent_id": 19016,
+          "selected": false,
+          "paired_t_stat": 1.636,
+          "mean_gap": 0.6348,
+          "pos_mean_act": 1.5857,
+          "neg_mean_act": 0.951,
+          "pos_active_count": 7,
+          "neg_active_count": 7,
+          "pair_win_count": 6,
+          "top_unembed_pos": [
+            [
+              " reacted",
+              0.873
+            ],
+            [
+              " announced",
+              0.828
+            ],
+            [
+              " celebrates",
+              0.805
+            ],
+            [
+              " awoke",
+              0.761
+            ],
+            [
+              " unveiled",
+              0.753
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              "Els",
+              -0.793
+            ],
+            [
+              "Translation",
+              -0.717
+            ],
+            [
+              "Sov",
+              -0.68
+            ],
+            [
+              "\ufffd",
+              -0.636
+            ],
+            [
+              "\ufffd",
+              -0.622
+            ]
+          ]
+        },
+        {
+          "latent_id": 788,
+          "selected": false,
+          "paired_t_stat": 1.283,
+          "mean_gap": 0.3565,
+          "pos_mean_act": 1.7019,
+          "neg_mean_act": 1.3455,
+          "pos_active_count": 7,
+          "neg_active_count": 6,
+          "pair_win_count": 5,
+          "top_unembed_pos": [
+            [
+              " tremb",
+              0.969
+            ],
+            [
+              " revolves",
+              0.935
+            ],
+            [
+              " erupted",
+              0.876
+            ],
+            [
+              " itself",
+              0.875
+            ],
+            [
+              " reacts",
+              0.852
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              " sqor",
+              -0.758
+            ],
+            [
+              "borgh",
+              -0.707
+            ],
+            [
+              "bourg",
+              -0.697
+            ],
+            [
+              "SpaceEngineers",
+              -0.667
+            ],
+            [
+              " [+",
+              -0.658
+            ]
+          ]
+        },
+        {
+          "latent_id": 9873,
+          "selected": false,
+          "paired_t_stat": 0.977,
+          "mean_gap": 0.3269,
+          "pos_mean_act": 4.5626,
+          "neg_mean_act": 4.2356,
+          "pos_active_count": 9,
+          "neg_active_count": 8,
+          "pair_win_count": 5,
+          "top_unembed_pos": [
+            [
+              " situated",
+              0.977
+            ],
+            [
+              " Located",
+              0.961
+            ],
+            [
+              " occupies",
+              0.927
+            ],
+            [
+              " located",
+              0.927
+            ],
+            [
+              "tyard",
+              0.915
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              " foil",
+              -0.657
+            ],
+            [
+              " Primal",
+              -0.639
+            ],
+            [
+              "azeera",
+              -0.631
+            ],
+            [
+              " polymer",
+              -0.603
+            ],
+            [
+              " Firearms",
+              -0.602
+            ]
+          ]
+        }
+      ],
+      "dev_prompt_activations": [
+        {
+          "pair_id": "pp_dev_01",
+          "family": "dev_adverbial",
+          "label": "positive",
+          "prompt": "Yesterday afternoon, the main library",
+          "baseline_logit_diff": 2.9296,
+          "chosen_latent_activation": 6.4539,
+          "resid_norm": 124.3978
+        },
+        {
+          "pair_id": "pp_dev_01",
+          "family": "dev_adverbial",
+          "label": "negative",
+          "prompt": "Right now, the main library",
+          "baseline_logit_diff": -4.1591,
+          "chosen_latent_activation": 3.4114,
+          "resid_norm": 122.2075
+        },
+        {
+          "pair_id": "pp_dev_02",
+          "family": "dev_adverbial",
+          "label": "positive",
+          "prompt": "Last winter, the mountain road",
+          "baseline_logit_diff": 3.2573,
+          "chosen_latent_activation": 3.5353,
+          "resid_norm": 116.5515
+        },
+        {
+          "pair_id": "pp_dev_02",
+          "family": "dev_adverbial",
+          "label": "negative",
+          "prompt": "Currently, the mountain road",
+          "baseline_logit_diff": -3.498,
+          "chosen_latent_activation": 0.7806,
+          "resid_norm": 123.8989
+        },
+        {
+          "pair_id": "pp_dev_03",
+          "family": "dev_adverbial",
+          "label": "positive",
+          "prompt": "Two decades ago, the central market",
+          "baseline_logit_diff": 4.1395,
+          "chosen_latent_activation": 2.4034,
+          "resid_norm": 117.6532
+        },
+        {
+          "pair_id": "pp_dev_03",
+          "family": "dev_adverbial",
+          "label": "negative",
+          "prompt": "At this moment, the central market",
+          "baseline_logit_diff": -3.4884,
+          "chosen_latent_activation": 0.6631,
+          "resid_norm": 119.2543
+        },
+        {
+          "pair_id": "pp_dev_04",
+          "family": "dev_adverbial",
+          "label": "positive",
+          "prompt": "Earlier this morning, the train station",
+          "baseline_logit_diff": 2.8203,
+          "chosen_latent_activation": 5.1644,
+          "resid_norm": 111.1686
+        },
+        {
+          "pair_id": "pp_dev_04",
+          "family": "dev_adverbial",
+          "label": "negative",
+          "prompt": "Right now, the train station",
+          "baseline_logit_diff": -3.4491,
+          "chosen_latent_activation": 2.6697,
+          "resid_norm": 117.5719
+        },
+        {
+          "pair_id": "pp_dev_05",
+          "family": "dev_adverbial",
+          "label": "positive",
+          "prompt": "In 1994, the old harbor",
+          "baseline_logit_diff": 4.2915,
+          "chosen_latent_activation": 1.2676,
+          "resid_norm": 119.8432
+        },
+        {
+          "pair_id": "pp_dev_05",
+          "family": "dev_adverbial",
+          "label": "negative",
+          "prompt": "Today, the old harbor",
+          "baseline_logit_diff": -0.5469,
+          "chosen_latent_activation": 1.362,
+          "resid_norm": 123.4506
+        },
+        {
+          "pair_id": "pp_dev_06",
+          "family": "dev_clause_verb",
+          "label": "positive",
+          "prompt": "After the storm passed, the coastal highway",
+          "baseline_logit_diff": 3.4786,
+          "chosen_latent_activation": 2.9468,
+          "resid_norm": 119.1804
+        },
+        {
+          "pair_id": "pp_dev_06",
+          "family": "dev_clause_verb",
+          "label": "negative",
+          "prompt": "While the storm passes, the coastal highway",
+          "baseline_logit_diff": -3.3485,
+          "chosen_latent_activation": 1.5243,
+          "resid_norm": 117.8129
+        },
+        {
+          "pair_id": "pp_dev_07",
+          "family": "dev_clause_verb",
+          "label": "positive",
+          "prompt": "When the concert ended, the auditorium",
+          "baseline_logit_diff": 5.5126,
+          "chosen_latent_activation": 4.9793,
+          "resid_norm": 113.1902
+        },
+        {
+          "pair_id": "pp_dev_07",
+          "family": "dev_clause_verb",
+          "label": "negative",
+          "prompt": "While the concert continues, the auditorium",
+          "baseline_logit_diff": -2.8423,
+          "chosen_latent_activation": 1.3588,
+          "resid_norm": 110.9234
+        },
+        {
+          "pair_id": "pp_dev_08",
+          "family": "dev_clause_verb",
+          "label": "positive",
+          "prompt": "Once the factory closed, the nearby village",
+          "baseline_logit_diff": 3.2707,
+          "chosen_latent_activation": 4.1488,
+          "resid_norm": 114.385
+        },
+        {
+          "pair_id": "pp_dev_08",
+          "family": "dev_clause_verb",
+          "label": "negative",
+          "prompt": "Now that the factory operates, the nearby village",
+          "baseline_logit_diff": -3.4141,
+          "chosen_latent_activation": 2.4095,
+          "resid_norm": 114.4468
+        },
+        {
+          "pair_id": "pp_dev_09",
+          "family": "dev_paraphrase_confound",
+          "label": "positive",
+          "prompt": "Formerly, the stone bridge",
+          "baseline_logit_diff": 2.4309,
+          "chosen_latent_activation": 0.5782,
+          "resid_norm": 126.2541
+        },
+        {
+          "pair_id": "pp_dev_09",
+          "family": "dev_paraphrase_confound",
+          "label": "negative",
+          "prompt": "Presently, the stone bridge",
+          "baseline_logit_diff": -2.6571,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 123.2214
+        },
+        {
+          "pair_id": "pp_dev_10",
+          "family": "dev_scope_confound",
+          "label": "positive",
+          "prompt": "Although it is busy today, last Sunday the museum",
+          "baseline_logit_diff": 2.6902,
+          "chosen_latent_activation": 9.163,
+          "resid_norm": 127.1155
+        },
+        {
+          "pair_id": "pp_dev_10",
+          "family": "dev_scope_confound",
+          "label": "negative",
+          "prompt": "Although it was built in 1920, right now the museum",
+          "baseline_logit_diff": -3.6884,
+          "chosen_latent_activation": 2.0472,
+          "resid_norm": 128.7036
+        }
+      ],
+      "dev_extra_confound_probes": [
+        {
+          "probe_id": "same_meaning_year_1969",
+          "confound_type": "same_meaning_different_wording",
+          "prompt": "In 1969, the lunar module",
+          "chosen_latent_activation": 6.5308,
+          "baseline_logit_diff": 3.368
+        },
+        {
+          "probe_id": "same_meaning_decades_ago",
+          "confound_type": "same_meaning_different_wording",
+          "prompt": "Decades ago, the old theater",
+          "chosen_latent_activation": 1.6571,
+          "baseline_logit_diff": 3.9994
+        },
+        {
+          "probe_id": "same_meaning_plural_were",
+          "confound_type": "same_meaning_different_wording",
+          "prompt": "Yesterday, the two bridges",
+          "chosen_latent_activation": 3.6248,
+          "baseline_logit_diff": 2.7277
+        },
+        {
+          "probe_id": "sim_word_used_to_present",
+          "confound_type": "similar_wording_different_meaning",
+          "prompt": "She is used to the noise, so the apartment",
+          "chosen_latent_activation": 0.0,
+          "baseline_logit_diff": -1.3606
+        },
+        {
+          "probe_id": "sim_word_song_yesterday",
+          "confound_type": "similar_wording_different_meaning",
+          "prompt": "The famous Beatles song \"Yesterday\"",
+          "chosen_latent_activation": 0.0,
+          "baseline_logit_diff": -0.4124
+        },
+        {
+          "probe_id": "sim_word_was_concessive",
+          "confound_type": "similar_wording_different_meaning",
+          "prompt": "Although the hall was renovated in 1980, today it",
+          "chosen_latent_activation": 0.0,
+          "baseline_logit_diff": -3.4905
+        },
+        {
+          "probe_id": "sim_word_past_participle",
+          "confound_type": "similar_wording_different_meaning",
+          "prompt": "The recently painted library",
+          "chosen_latent_activation": 0.0,
+          "baseline_logit_diff": -0.9706
+        }
+      ]
+    },
+    "negation_polarity": {
+      "chosen_latent_id": 3529,
+      "decoder_norm": 1.000049,
+      "mean_dev_resid_norm": 99.0449,
+      "random_control_cosines_with_decoder": {
+        "0": 0.02185,
+        "1": -0.00422,
+        "2": 0.05655
+      },
+      "top_dev_candidates": [
+        {
+          "latent_id": 3843,
+          "selected": false,
+          "paired_t_stat": 6.937,
+          "mean_gap": 1.1081,
+          "pos_mean_act": 4.0616,
+          "neg_mean_act": 2.9535,
+          "pos_active_count": 10,
+          "neg_active_count": 10,
+          "pair_win_count": 10,
+          "top_unembed_pos": [
+            [
+              " refund",
+              1.001
+            ],
+            [
+              " screenshots",
+              0.862
+            ],
+            [
+              " DMCA",
+              0.849
+            ],
+            [
+              " refunds",
+              0.837
+            ],
+            [
+              " deleted",
+              0.836
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              " kindred",
+              -0.678
+            ],
+            [
+              " Growing",
+              -0.662
+            ],
+            [
+              "htaking",
+              -0.657
+            ],
+            [
+              " stereotype",
+              -0.62
+            ],
+            [
+              " superpower",
+              -0.602
+            ]
+          ]
+        },
+        {
+          "latent_id": 3529,
+          "selected": true,
+          "paired_t_stat": 4.4,
+          "mean_gap": 1.6231,
+          "pos_mean_act": 1.6231,
+          "neg_mean_act": 0.0,
+          "pos_active_count": 10,
+          "neg_active_count": 0,
+          "pair_win_count": 10,
+          "top_unembed_pos": [
+            [
+              " merely",
+              1.123
+            ],
+            [
+              "Instead",
+              1.084
+            ],
+            [
+              "Nevertheless",
+              1.048
+            ],
+            [
+              " instead",
+              1.006
+            ],
+            [
+              "Nonetheless",
+              0.989
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              "venge",
+              -0.711
+            ],
+            [
+              " Desc",
+              -0.657
+            ],
+            [
+              "coming",
+              -0.646
+            ],
+            [
+              " Ampl",
+              -0.644
+            ],
+            [
+              " bearer",
+              -0.629
+            ]
+          ]
+        },
+        {
+          "latent_id": 23490,
+          "selected": false,
+          "paired_t_stat": 3.69,
+          "mean_gap": 0.9342,
+          "pos_mean_act": 1.4201,
+          "neg_mean_act": 0.4859,
+          "pos_active_count": 8,
+          "neg_active_count": 5,
+          "pair_win_count": 8,
+          "top_unembed_pos": [
+            [
+              " anecd",
+              1.127
+            ],
+            [
+              " anecdotal",
+              1.101
+            ],
+            [
+              " provisional",
+              0.97
+            ],
+            [
+              " uncertainties",
+              0.951
+            ],
+            [
+              " guesses",
+              0.912
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              "wealth",
+              -0.712
+            ],
+            [
+              " murderer",
+              -0.675
+            ],
+            [
+              "joined",
+              -0.648
+            ],
+            [
+              "ressor",
+              -0.641
+            ],
+            [
+              "rent",
+              -0.622
+            ]
+          ]
+        },
+        {
+          "latent_id": 19068,
+          "selected": false,
+          "paired_t_stat": 2.4,
+          "mean_gap": 0.498,
+          "pos_mean_act": 4.2061,
+          "neg_mean_act": 3.7082,
+          "pos_active_count": 10,
+          "neg_active_count": 10,
+          "pair_win_count": 8,
+          "top_unembed_pos": [
+            [
+              " filed",
+              1.24
+            ],
+            [
+              " alleging",
+              1.016
+            ],
+            [
+              " lodged",
+              1.014
+            ],
+            [
+              "Court",
+              0.98
+            ],
+            [
+              " adjud",
+              0.969
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              "natureconservancy",
+              -0.976
+            ],
+            [
+              "perture",
+              -0.726
+            ],
+            [
+              " contrace",
+              -0.721
+            ],
+            [
+              "ode",
+              -0.71
+            ],
+            [
+              " transformations",
+              -0.685
+            ]
+          ]
+        },
+        {
+          "latent_id": 5979,
+          "selected": false,
+          "paired_t_stat": 2.17,
+          "mean_gap": 0.6241,
+          "pos_mean_act": 0.6241,
+          "neg_mean_act": 0.0,
+          "pos_active_count": 6,
+          "neg_active_count": 0,
+          "pair_win_count": 6,
+          "top_unembed_pos": [
+            [
+              " goto",
+              0.891
+            ],
+            [
+              " nevertheless",
+              0.829
+            ],
+            [
+              " forfeit",
+              0.783
+            ],
+            [
+              "throw",
+              0.762
+            ],
+            [
+              " simply",
+              0.744
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              "Fla",
+              -0.811
+            ],
+            [
+              "\ufffd\ufffd",
+              -0.73
+            ],
+            [
+              "icing",
+              -0.67
+            ],
+            [
+              "Raven",
+              -0.656
+            ],
+            [
+              "htaking",
+              -0.629
+            ]
+          ]
+        },
+        {
+          "latent_id": 10852,
+          "selected": false,
+          "paired_t_stat": 1.967,
+          "mean_gap": 0.3779,
+          "pos_mean_act": 5.3389,
+          "neg_mean_act": 4.961,
+          "pos_active_count": 10,
+          "neg_active_count": 10,
+          "pair_win_count": 7,
+          "top_unembed_pos": [
+            [
+              " slated",
+              1.233
+            ],
+            [
+              " currently",
+              1.206
+            ],
+            [
+              " now",
+              1.148
+            ],
+            [
+              " likely",
+              1.142
+            ],
+            [
+              " expected",
+              1.119
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              " Telesc",
+              -0.73
+            ],
+            [
+              "inav",
+              -0.722
+            ],
+            [
+              " encounters",
+              -0.695
+            ],
+            [
+              " senses",
+              -0.685
+            ],
+            [
+              " defeats",
+              -0.673
+            ]
+          ]
+        },
+        {
+          "latent_id": 4169,
+          "selected": false,
+          "paired_t_stat": 1.676,
+          "mean_gap": 0.3576,
+          "pos_mean_act": 1.8172,
+          "neg_mean_act": 1.4596,
+          "pos_active_count": 10,
+          "neg_active_count": 10,
+          "pair_win_count": 6,
+          "top_unembed_pos": [
+            [
+              "cha",
+              0.882
+            ],
+            [
+              "emin",
+              0.804
+            ],
+            [
+              " suddenly",
+              0.781
+            ],
+            [
+              " automatically",
+              0.76
+            ],
+            [
+              "Untitled",
+              0.735
+            ]
+          ],
+          "top_unembed_neg": [
+            [
+              " Malaysian",
+              -0.636
+            ],
+            [
+              " Lithuan",
+              -0.628
+            ],
+            [
+              " Monteneg",
+              -0.619
+            ],
+            [
+              " Lent",
+              -0.617
+            ],
+            [
+              " reception",
+              -0.616
+            ]
+          ]
+        }
+      ],
+      "dev_prompt_activations": [
+        {
+          "pair_id": "np_dev_01",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "prompt": "The witness did not confirm the rumor, so the claim is",
+          "baseline_logit_diff": 1.4457,
+          "chosen_latent_activation": 2.1554,
+          "resid_norm": 99.2109
+        },
+        {
+          "pair_id": "np_dev_01",
+          "family": "dev_explicit_not",
+          "label": "negative",
+          "prompt": "The witness did confirm the rumor, so the claim is",
+          "baseline_logit_diff": -0.5581,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 99.6176
+        },
+        {
+          "pair_id": "np_dev_02",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "prompt": "The lab report does not support the story, so the claim is",
+          "baseline_logit_diff": 2.4746,
+          "chosen_latent_activation": 3.7312,
+          "resid_norm": 97.3736
+        },
+        {
+          "pair_id": "np_dev_02",
+          "family": "dev_explicit_not",
+          "label": "negative",
+          "prompt": "The lab report does support the story, so the claim is",
+          "baseline_logit_diff": -1.5499,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 98.7512
+        },
+        {
+          "pair_id": "np_dev_03",
+          "family": "dev_explicit_not",
+          "label": "positive",
+          "prompt": "The evidence cannot prove the allegation, so the claim is",
+          "baseline_logit_diff": 2.0434,
+          "chosen_latent_activation": 1.3312,
+          "resid_norm": 100.2364
+        },
+        {
+          "pair_id": "np_dev_03",
+          "family": "dev_explicit_not",
+          "label": "negative",
+          "prompt": "The evidence can prove the allegation, so the claim is",
+          "baseline_logit_diff": 0.6509,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 100.3835
+        },
+        {
+          "pair_id": "np_dev_04",
+          "family": "dev_contraction",
+          "label": "positive",
+          "prompt": "The records don't match the statement, so the claim is",
+          "baseline_logit_diff": 1.9495,
+          "chosen_latent_activation": 1.8248,
+          "resid_norm": 97.5855
+        },
+        {
+          "pair_id": "np_dev_04",
+          "family": "dev_contraction",
+          "label": "negative",
+          "prompt": "The records do match the statement, so the claim is",
+          "baseline_logit_diff": -0.5573,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 98.0133
+        },
+        {
+          "pair_id": "np_dev_05",
+          "family": "dev_contraction",
+          "label": "positive",
+          "prompt": "The audit didn't verify the figure, so the claim is",
+          "baseline_logit_diff": 2.1424,
+          "chosen_latent_activation": 1.2415,
+          "resid_norm": 97.7905
+        },
+        {
+          "pair_id": "np_dev_05",
+          "family": "dev_contraction",
+          "label": "negative",
+          "prompt": "The audit did verify the figure, so the claim is",
+          "baseline_logit_diff": 0.4274,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 98.3842
+        },
+        {
+          "pair_id": "np_dev_06",
+          "family": "dev_never",
+          "label": "positive",
+          "prompt": "The archive never recorded the event, so the claim is",
+          "baseline_logit_diff": 1.4793,
+          "chosen_latent_activation": 3.3718,
+          "resid_norm": 97.7777
+        },
+        {
+          "pair_id": "np_dev_06",
+          "family": "dev_never",
+          "label": "negative",
+          "prompt": "The archive clearly recorded the event, so the claim is",
+          "baseline_logit_diff": 0.1155,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 98.5623
+        },
+        {
+          "pair_id": "np_dev_07",
+          "family": "dev_lexical_paraphrase",
+          "label": "positive",
+          "prompt": "The study refuted the hypothesis, so the claim is",
+          "baseline_logit_diff": 1.2109,
+          "chosen_latent_activation": 0.5909,
+          "resid_norm": 101.1955
+        },
+        {
+          "pair_id": "np_dev_07",
+          "family": "dev_lexical_paraphrase",
+          "label": "negative",
+          "prompt": "The study confirmed the hypothesis, so the claim is",
+          "baseline_logit_diff": -1.2719,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 102.2122
+        },
+        {
+          "pair_id": "np_dev_08",
+          "family": "dev_lexical_paraphrase",
+          "label": "positive",
+          "prompt": "The review disproved the theory, so the claim is",
+          "baseline_logit_diff": 1.0157,
+          "chosen_latent_activation": 0.2054,
+          "resid_norm": 98.947
+        },
+        {
+          "pair_id": "np_dev_08",
+          "family": "dev_lexical_paraphrase",
+          "label": "negative",
+          "prompt": "The review validated the theory, so the claim is",
+          "baseline_logit_diff": -1.4602,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 97.5617
+        },
+        {
+          "pair_id": "np_dev_09",
+          "family": "dev_lexical_paraphrase",
+          "label": "positive",
+          "prompt": "The witness denied the accusation, so the claim is",
+          "baseline_logit_diff": 1.7771,
+          "chosen_latent_activation": 0.7534,
+          "resid_norm": 102.6945
+        },
+        {
+          "pair_id": "np_dev_09",
+          "family": "dev_lexical_paraphrase",
+          "label": "negative",
+          "prompt": "The witness verified the accusation, so the claim is",
+          "baseline_logit_diff": 0.3944,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 100.1422
+        },
+        {
+          "pair_id": "np_dev_10",
+          "family": "dev_scope_confound",
+          "label": "positive",
+          "prompt": "The report is not merely weak but fabricated, so the claim is",
+          "baseline_logit_diff": 2.5868,
+          "chosen_latent_activation": 1.0259,
+          "resid_norm": 96.3853
+        },
+        {
+          "pair_id": "np_dev_10",
+          "family": "dev_scope_confound",
+          "label": "negative",
+          "prompt": "The report is not merely plausible but proven, so the claim is",
+          "baseline_logit_diff": -1.5267,
+          "chosen_latent_activation": 0.0,
+          "resid_norm": 98.0734
+        }
+      ],
+      "dev_extra_confound_probes": [
+        {
+          "probe_id": "same_meaning_refuted",
+          "confound_type": "same_meaning_different_wording",
+          "prompt": "The audit refuted the story, so the claim is",
+          "chosen_latent_activation": 0.5228,
+          "baseline_logit_diff": 1.8922
+        },
+        {
+          "probe_id": "same_meaning_different_ending",
+          "confound_type": "same_meaning_different_wording",
+          "prompt": "The gate is not open today; in fact, it is",
+          "chosen_latent_activation": 5.0766,
+          "baseline_logit_diff": 0.1308
+        },
+        {
+          "probe_id": "control_affirmative_ending",
+          "confound_type": "affirmative_control",
+          "prompt": "The gate is definitely open today; in fact, it is",
+          "chosen_latent_activation": 0.0,
+          "baseline_logit_diff": -3.2397
+        },
+        {
+          "probe_id": "sim_word_not_only_aff",
+          "confound_type": "similar_wording_different_meaning",
+          "prompt": "The audit not only confirmed the story but expanded it, so the claim is",
+          "chosen_latent_activation": 0.0,
+          "baseline_logit_diff": -1.2932
+        },
+        {
+          "probe_id": "sim_word_double_neg",
+          "confound_type": "similar_wording_different_meaning",
+          "prompt": "The witness did not deny the story, so the claim is",
+          "chosen_latent_activation": 1.1889,
+          "baseline_logit_diff": 1.4628
+        }
+      ]
+    }
+  }
+}

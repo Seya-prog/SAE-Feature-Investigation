@@ -1,0 +1,101 @@
+feature_name,option_id,prompt_id,split,family,pair_id,label,prompt,token_count,intervention_position,intervention_token_str,target_token_str,target_token_id,contrast_token_str,contrast_token_id
+past_vs_present,4,pp_dev_01_pos,dev,dev_adverbial,pp_dev_01,positive,"Yesterday afternoon, the main library",7,6, library, was,373, is,318
+past_vs_present,4,pp_dev_01_neg,dev,dev_adverbial,pp_dev_01,negative,"Right now, the main library",7,6, library, was,373, is,318
+past_vs_present,4,pp_dev_02_pos,dev,dev_adverbial,pp_dev_02,positive,"Last winter, the mountain road",7,6, road, was,373, is,318
+past_vs_present,4,pp_dev_02_neg,dev,dev_adverbial,pp_dev_02,negative,"Currently, the mountain road",6,5, road, was,373, is,318
+past_vs_present,4,pp_dev_03_pos,dev,dev_adverbial,pp_dev_03,positive,"Two decades ago, the central market",8,7, market, was,373, is,318
+past_vs_present,4,pp_dev_03_neg,dev,dev_adverbial,pp_dev_03,negative,"At this moment, the central market",8,7, market, was,373, is,318
+past_vs_present,4,pp_dev_04_pos,dev,dev_adverbial,pp_dev_04,positive,"Earlier this morning, the train station",8,7, station, was,373, is,318
+past_vs_present,4,pp_dev_04_neg,dev,dev_adverbial,pp_dev_04,negative,"Right now, the train station",7,6, station, was,373, is,318
+past_vs_present,4,pp_dev_05_pos,dev,dev_adverbial,pp_dev_05,positive,"In 1994, the old harbor",7,6, harbor, was,373, is,318
+past_vs_present,4,pp_dev_05_neg,dev,dev_adverbial,pp_dev_05,negative,"Today, the old harbor",6,5, harbor, was,373, is,318
+past_vs_present,4,pp_dev_06_pos,dev,dev_clause_verb,pp_dev_06,positive,"After the storm passed, the coastal highway",9,8, highway, was,373, is,318
+past_vs_present,4,pp_dev_06_neg,dev,dev_clause_verb,pp_dev_06,negative,"While the storm passes, the coastal highway",9,8, highway, was,373, is,318
+past_vs_present,4,pp_dev_07_pos,dev,dev_clause_verb,pp_dev_07,positive,"When the concert ended, the auditorium",9,8,ium, was,373, is,318
+past_vs_present,4,pp_dev_07_neg,dev,dev_clause_verb,pp_dev_07,negative,"While the concert continues, the auditorium",9,8,ium, was,373, is,318
+past_vs_present,4,pp_dev_08_pos,dev,dev_clause_verb,pp_dev_08,positive,"Once the factory closed, the nearby village",9,8, village, was,373, is,318
+past_vs_present,4,pp_dev_08_neg,dev,dev_clause_verb,pp_dev_08,negative,"Now that the factory operates, the nearby village",10,9, village, was,373, is,318
+past_vs_present,4,pp_dev_09_pos,dev,dev_paraphrase_confound,pp_dev_09,positive,"Formerly, the stone bridge",7,6, bridge, was,373, is,318
+past_vs_present,4,pp_dev_09_neg,dev,dev_paraphrase_confound,pp_dev_09,negative,"Presently, the stone bridge",7,6, bridge, was,373, is,318
+past_vs_present,4,pp_dev_10_pos,dev,dev_scope_confound,pp_dev_10,positive,"Although it is busy today, last Sunday the museum",11,10, museum, was,373, is,318
+past_vs_present,4,pp_dev_10_neg,dev,dev_scope_confound,pp_dev_10,negative,"Although it was built in 1920, right now the museum",12,11, museum, was,373, is,318
+past_vs_present,4,pp_test_01_pos,test,test_in_dist_temporal,pp_test_01,positive,"Last autumn, the wooden pier",7,6, pier, was,373, is,318
+past_vs_present,4,pp_test_01_neg,test,test_in_dist_temporal,pp_test_01,negative,"Right now, the wooden pier",7,6, pier, was,373, is,318
+past_vs_present,4,pp_test_02_pos,test,test_in_dist_temporal,pp_test_02,positive,"Three centuries ago, the northern fortress",8,7, fortress, was,373, is,318
+past_vs_present,4,pp_test_02_neg,test,test_in_dist_temporal,pp_test_02,negative,"At present, the northern fortress",7,6, fortress, was,373, is,318
+past_vs_present,4,pp_test_03_pos,test,test_in_dist_temporal,pp_test_03,positive,"In 1978, the regional airport",7,6, airport, was,373, is,318
+past_vs_present,4,pp_test_03_neg,test,test_in_dist_temporal,pp_test_03,negative,"Currently, the regional airport",6,5, airport, was,373, is,318
+past_vs_present,4,pp_test_04_pos,test,test_in_dist_temporal,pp_test_04,positive,"After the flood subsided, the river valley",10,9, valley, was,373, is,318
+past_vs_present,4,pp_test_04_neg,test,test_in_dist_temporal,pp_test_04,negative,"While the flood subsides, the river valley",10,9, valley, was,373, is,318
+past_vs_present,4,pp_test_05_pos,test,test_in_dist_temporal,pp_test_05,positive,"Although the roof is leaking today, last month the chapel",12,11, chapel, was,373, is,318
+past_vs_present,4,pp_test_05_neg,test,test_in_dist_temporal,pp_test_05,negative,"Although the roof was patched in 1985, today the chapel",12,11, chapel, was,373, is,318
+past_vs_present,4,pp_test_06_pos,test,test_novel_backshift,pp_test_06,positive,The curator recalled that the marble statue,8,7, statue, was,373, is,318
+past_vs_present,4,pp_test_06_neg,test,test_novel_backshift,pp_test_06,negative,The curator confirms that the marble statue,8,7, statue, was,373, is,318
+past_vs_present,4,pp_test_07_pos,test,test_novel_backshift,pp_test_07,positive,The pilot noticed that the eastern runway,8,7, runway, was,373, is,318
+past_vs_present,4,pp_test_07_neg,test,test_novel_backshift,pp_test_07,negative,The pilot observes that the eastern runway,8,7, runway, was,373, is,318
+past_vs_present,4,pp_test_08_pos,test,test_novel_backshift,pp_test_08,positive,The surveyor reported that the iron tower,9,8, tower, was,373, is,318
+past_vs_present,4,pp_test_08_neg,test,test_novel_backshift,pp_test_08,negative,The surveyor explains that the iron tower,9,8, tower, was,373, is,318
+past_vs_present,4,pp_test_09_pos,test,test_novel_backshift,pp_test_09,positive,The historian wrote that the coastal abbey,9,8,bey, was,373, is,318
+past_vs_present,4,pp_test_09_neg,test,test_novel_backshift,pp_test_09,negative,The historian notes that the coastal abbey,9,8,bey, was,373, is,318
+past_vs_present,4,pp_test_10_pos,test,test_novel_backshift,pp_test_10,positive,The inspector discovered that the backup generator,8,7, generator, was,373, is,318
+past_vs_present,4,pp_test_10_neg,test,test_novel_backshift,pp_test_10,negative,The inspector certifies that the backup generator,9,8, generator, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_01,test,unrelated,unrel_01,unrelated,The recipe calls for two cups of warm,9,8, warm, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_02,test,unrelated,unrel_02,unrelated,Mount Everest sits along the border between Nepal and,10,9, and, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_03,test,unrelated,unrel_03,unrelated,A standard piano keyboard contains eighty-eight black and,11,10, and, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_04,test,unrelated,unrel_04,unrelated,Copper wires conduct electricity efficiently because of their,10,9, their, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_05,test,unrelated,unrel_05,unrelated,"To sharpen a kitchen knife, hold the blade at",12,11, at, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_06,test,unrelated,unrel_06,unrelated,Honeybees communicate the direction of nearby flowers through,11,10, through, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_07,test,unrelated,unrel_07,unrelated,"The library catalog organizes books by author, title, and",13,12, and, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_08,test,unrelated,unrel_08,unrelated,"Photosynthesis converts sunlight, water, and carbon dioxide into",12,11, into, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_09,test,unrelated,unrel_09,unrelated,Most commercial airplanes cruise at an altitude of about,10,9, about, was,373, is,318
+past_vs_present,4,past_vs_present_unrel_10,test,unrelated,unrel_10,unrelated,Chess players typically begin the opening phase by controlling,11,10, controlling, was,373, is,318
+negation_polarity,1,np_dev_01_pos,dev,dev_explicit_not,np_dev_01,positive,"The witness did not confirm the rumor, so the claim is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_dev_01_neg,dev,dev_explicit_not,np_dev_01,negative,"The witness did confirm the rumor, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_02_pos,dev,dev_explicit_not,np_dev_02,positive,"The lab report does not support the story, so the claim is",14,13, is, false,3991, true,2081
+negation_polarity,1,np_dev_02_neg,dev,dev_explicit_not,np_dev_02,negative,"The lab report does support the story, so the claim is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_dev_03_pos,dev,dev_explicit_not,np_dev_03,positive,"The evidence cannot prove the allegation, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_03_neg,dev,dev_explicit_not,np_dev_03,negative,"The evidence can prove the allegation, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_04_pos,dev,dev_contraction,np_dev_04,positive,"The records don't match the statement, so the claim is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_dev_04_neg,dev,dev_contraction,np_dev_04,negative,"The records do match the statement, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_05_pos,dev,dev_contraction,np_dev_05,positive,"The audit didn't verify the figure, so the claim is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_dev_05_neg,dev,dev_contraction,np_dev_05,negative,"The audit did verify the figure, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_06_pos,dev,dev_never,np_dev_06,positive,"The archive never recorded the event, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_06_neg,dev,dev_never,np_dev_06,negative,"The archive clearly recorded the event, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_07_pos,dev,dev_lexical_paraphrase,np_dev_07,positive,"The study refuted the hypothesis, so the claim is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_dev_07_neg,dev,dev_lexical_paraphrase,np_dev_07,negative,"The study confirmed the hypothesis, so the claim is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_dev_08_pos,dev,dev_lexical_paraphrase,np_dev_08,positive,"The review disproved the theory, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_dev_08_neg,dev,dev_lexical_paraphrase,np_dev_08,negative,"The review validated the theory, so the claim is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_dev_09_pos,dev,dev_lexical_paraphrase,np_dev_09,positive,"The witness denied the accusation, so the claim is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_dev_09_neg,dev,dev_lexical_paraphrase,np_dev_09,negative,"The witness verified the accusation, so the claim is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_dev_10_pos,dev,dev_scope_confound,np_dev_10,positive,"The report is not merely weak but fabricated, so the claim is",14,13, is, false,3991, true,2081
+negation_polarity,1,np_dev_10_neg,dev,dev_scope_confound,np_dev_10,negative,"The report is not merely plausible but proven, so the claim is",14,13, is, false,3991, true,2081
+negation_polarity,1,np_test_01_pos,test,test_in_dist_explicit,np_test_01,positive,"The chemist did not replicate the finding, so the claim is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_test_01_neg,test,test_in_dist_explicit,np_test_01,negative,"The chemist did replicate the finding, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_02_pos,test,test_in_dist_explicit,np_test_02,positive,"The sensor does not detect the signal, so the claim is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_test_02_neg,test,test_in_dist_explicit,np_test_02,negative,"The sensor does detect the signal, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_03_pos,test,test_in_dist_explicit,np_test_03,positive,"The blueprint doesn't match the measurements, so the claim is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_test_03_neg,test,test_in_dist_explicit,np_test_03,negative,"The blueprint does match the measurements, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_04_pos,test,test_in_dist_explicit,np_test_04,positive,"The registry never listed the patent, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_04_neg,test,test_in_dist_explicit,np_test_04,negative,"The registry clearly listed the patent, so the claim is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_05_pos,test,test_in_dist_explicit,np_test_05,positive,"The memo is not only flawed but forged, so the claim is",14,13, is, false,3991, true,2081
+negation_polarity,1,np_test_05_neg,test,test_in_dist_explicit,np_test_05,negative,"The memo is not only accurate but verified, so the claim is",14,13, is, false,3991, true,2081
+negation_polarity,1,np_test_06_pos,test,test_novel_implicit,np_test_06,positive,"Without any supporting evidence in the file, the allegation is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_06_neg,test,test_novel_implicit,np_test_06,negative,"With overwhelming supporting evidence in the file, the allegation is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_07_pos,test,test_novel_implicit,np_test_07,positive,"Contrary to the leaked document, the headline is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_test_07_neg,test,test_novel_implicit,np_test_07,negative,"Consistent with the leaked document, the headline is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_test_08_pos,test,test_novel_implicit,np_test_08,positive,"In the absence of witness testimony, the accusation is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_test_08_neg,test,test_novel_implicit,np_test_08,negative,"In the presence of witness testimony, the accusation is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_test_09_pos,test,test_novel_implicit,np_test_09,positive,"Far from matching the ledger entries, the balance statement is",12,11, is, false,3991, true,2081
+negation_polarity,1,np_test_09_neg,test,test_novel_implicit,np_test_09,negative,"Exactly matching the ledger entries, the balance statement is",11,10, is, false,3991, true,2081
+negation_polarity,1,np_test_10_pos,test,test_novel_implicit,np_test_10,positive,"Lacking any corroboration from the logs, the narrative is",13,12, is, false,3991, true,2081
+negation_polarity,1,np_test_10_neg,test,test_novel_implicit,np_test_10,negative,"Backed by full corroboration from the logs, the narrative is",14,13, is, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_01,test,unrelated,unrel_01,unrelated,The recipe calls for two cups of warm,9,8, warm, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_02,test,unrelated,unrel_02,unrelated,Mount Everest sits along the border between Nepal and,10,9, and, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_03,test,unrelated,unrel_03,unrelated,A standard piano keyboard contains eighty-eight black and,11,10, and, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_04,test,unrelated,unrel_04,unrelated,Copper wires conduct electricity efficiently because of their,10,9, their, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_05,test,unrelated,unrel_05,unrelated,"To sharpen a kitchen knife, hold the blade at",12,11, at, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_06,test,unrelated,unrel_06,unrelated,Honeybees communicate the direction of nearby flowers through,11,10, through, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_07,test,unrelated,unrel_07,unrelated,"The library catalog organizes books by author, title, and",13,12, and, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_08,test,unrelated,unrel_08,unrelated,"Photosynthesis converts sunlight, water, and carbon dioxide into",12,11, into, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_09,test,unrelated,unrel_09,unrelated,Most commercial airplanes cruise at an altitude of about,10,9, about, false,3991, true,2081
+negation_polarity,1,negation_polarity_unrel_10,test,unrelated,unrel_10,unrelated,Chess players typically begin the opening phase by controlling,11,10, controlling, false,3991, true,2081

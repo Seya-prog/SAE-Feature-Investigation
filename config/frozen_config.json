@@ -1,0 +1,85 @@
+{
+  "frozen_utc": "2026-12-16T08:10:11.358394+00:00",
+  "prompts_file": "data/prompts.json",
+  "prompts_sha256": "48d1dc9eee71169a6c38dfe30377d16a7dc1538768dbdd71f23d5a1ec583e4fe",
+  "versions": {
+    "python": "3.11.18",
+    "platform": "Linux-7.3.8-arch1-1-x86_64-with-glibc2.44",
+    "torch": "2.15.0+cpu",
+    "transformer_lens": "4.5.0",
+    "sae_lens": "6.57.1",
+    "transformers": "5.23.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2"
+  },
+  "model": {
+    "name": "gpt2",
+    "canonical_name": "gpt2-small",
+    "loader": "TransformerBridge.boot_transformers('gpt2', device='cpu') + enable_compatibility_mode()",
+    "frozen_weights": true,
+    "prepend_bos": true,
+    "max_prompt_tokens": 64
+  },
+  "sae": {
+    "release": "gpt2-small-res-jb",
+    "sae_id": "blocks.8.hook_resid_pre",
+    "hook_name": "blocks.8.hook_resid_pre",
+    "d_in": 768,
+    "d_sae": 24576,
+    "frozen_weights": true
+  },
+  "protocol": {
+    "position_rule": "last_token_before_scored (index = seq_len - 1)",
+    "preserve_reconstruction_error": true,
+    "ablation_formula": "h'[pos] = h[pos] - f_j(h[pos]) * d_j",
+    "steering_formula": "h'[pos] = h[pos] + s * d_j",
+    "random_control_formula": "h'[pos] = h[pos] + ||delta||_2 * u_seed, u_seed ~ N(0, I)/||.||_2",
+    "random_seeds": [
+      0,
+      1,
+      2
+    ],
+    "noop_tolerance_max_abs_logit_diff": 1e-05,
+    "batch_size": 4,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 42
+  },
+  "features": {
+    "past_vs_present": {
+      "option_id": 4,
+      "option_name": "Past versus present language",
+      "latent_id": 1786,
+      "target_token_str": " was",
+      "target_token_id": 373,
+      "contrast_token_str": " is",
+      "contrast_token_id": 318,
+      "steering_strength_s": 12.0,
+      "steering_strength_2s": 24.0,
+      "strength_rationale": "Chosen on dev data as ~10% of dev mean ||h|| (119.6) and ~1.3x dev max activation (9.16), yielding clear steering over random controls while keeping dev-calibration unrelated KL < 0.03 at 2s.",
+      "competing_hypotheses": {
+        "H1_general_tense_frame": "Latent 1786 tracks an active clause-level past-time grammatical/narrative frame at the subject position, generalizing to sequence-of-tenses backshifting without temporal adverbials and suppressing past words embedded inside present main clauses.",
+        "H2_surface_adverb_cue": "Latent 1786 primarily detects explicit temporal-setting adverbials/conjunctions ('Yesterday', 'Last winter', 'In 1994', 'After...') rather than grammatical tense state in general.",
+        "distinguishing_prediction": "Under H1, Latent 1786 activates cleanly on held-out Test Family 2 (reporting-verb backshifting with zero temporal adverbials) and shifts 'was' - 'is' causally under ablation/steering above norm-matched random controls; under H2, activation collapses on Test Family 2."
+      }
+    },
+    "negation_polarity": {
+      "option_id": 1,
+      "option_name": "Negation and claim polarity",
+      "latent_id": 3529,
+      "target_token_str": " false",
+      "target_token_id": 3991,
+      "contrast_token_str": " true",
+      "contrast_token_id": 2081,
+      "steering_strength_s": 10.0,
+      "steering_strength_2s": 20.0,
+      "strength_rationale": "Chosen on dev data as ~10% of dev mean ||h|| (99.0) and ~2.7x dev max activation (3.73), yielding strong directional shift on affirmative prompts over random controls while keeping dev-calibration unrelated KL < 0.03 at 2s.",
+      "competing_hypotheses": {
+        "H1_claim_polarity_semantics": "Latent 3529 represents negative/refuted claim polarity independently of explicit negation tokens, so it should remain active on implicit/prepositional negation without 'not'/'never'/'n't' (Test Family 2) and resist non-negating 'not only...but' scope confounds.",
+        "H2_explicit_negation_contrast_cue": "Latent 3529 primarily tracks explicit negation or contrastive-correction cues ('not', 'n't', 'never', 'instead/merely') rather than general claim falsity, so it should fire strongly on Test Family 1 (explicit negation) but weaken or vanish on Test Family 2 (implicit/prepositional negation without explicit negation words).",
+        "distinguishing_prediction": "Under H1, Latent 3529 activates comparably on Test Family 2 (implicit prepositional/participial negation) and Test Family 1 (explicit negation); under H2, activation drops sharply on Test Family 2 despite strong intended polarity contrast, and causal ablation effects on 'false' - 'true' may remain small if polarity reasoning relies on distributed circuits."
+      }
+    }
+  }
+}
